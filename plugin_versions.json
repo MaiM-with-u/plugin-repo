@@ -9533,6 +9533,74 @@
       "mode": "releases",
       "versions": [
         {
+          "version": "1.13.1",
+          "tag": "v1.13.1",
+          "commit": "eef07462ae22d0c6283b163b695e0c09fbd0e7a1",
+          "prerelease": false,
+          "yanked": false,
+          "published_at": "2027-01-02T13:13:17Z",
+          "release_url": "https://github.com/TAIY2020/smart_poke_plugin/releases/tag/v1.13.1",
+          "release_notes": "## 主要更新\r\n\r\n- 将 MaiBot SDK 最低版本要求调整为 2.8.2，确保 LLM 反应档使用的 `task_name` 参数可用。\r\n- 移除表情查询中已弃用且不生效的 `limit` 参数，避免产生弃用警告。\r\n",
+          "manifest": {
+            "manifest_version": 2,
+            "version": "1.13.1",
+            "name": "智能戳一戳插件 | Smart Poke Plugin",
+            "description": "一个让麦麦在 QQ 戳一戳里尽量像真人一样反应的拟人化交互插件。",
+            "author": {
+              "name": "TaiYang",
+              "url": "https://github.com/TAIY2020"
+            },
+            "license": "MIT",
+            "urls": {
+              "repository": "https://github.com/TAIY2020/smart_poke_plugin",
+              "homepage": "https://github.com/TAIY2020/smart_poke_plugin",
+              "documentation": "https://github.com/TAIY2020/smart_poke_plugin",
+              "issues": "https://github.com/TAIY2020/smart_poke_plugin/issues"
+            },
+            "host_application": {
+              "min_version": "1.2.5",
+              "max_version": "1.4.99"
+            },
+            "sdk": {
+              "min_version": "2.8.2",
+              "max_version": "2.99.99"
+            },
+            "dependencies": [],
+            "capabilities": [
+              "send.text",
+              "send.emoji",
+              "api.call",
+              "emoji.get_random",
+              "emoji.get_by_description",
+              "emoji.get_emotions",
+              "chat.get_stream_by_group_id",
+              "chat.get_stream_by_user_id",
+              "chat.open_session",
+              "message.get_recent",
+              "message.build_readable",
+              "maisaka.context.append",
+              "llm.generate",
+              "config.get",
+              "personality.get_current"
+            ],
+            "i18n": {
+              "default_locale": "zh-CN",
+              "locales_path": "_locales",
+              "supported_locales": [
+                "zh-CN"
+              ]
+            },
+            "plugin_type": "game",
+            "display": {
+              "icon": {
+                "type": "local",
+                "value": "./assets/icon.webp"
+              }
+            },
+            "id": "TAIY2020.smart_poke_plugin"
+          }
+        },
+        {
           "version": "1.13.0",
           "tag": "v1.13.0",
           "commit": "df29e929bde938789360569a27fb1171f40325cd",
